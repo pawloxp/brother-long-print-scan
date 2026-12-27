@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.prn
+*.bin
+*.bmp
+*.exe
+scans/
+*_s[0-9]*.jpg
+work/
