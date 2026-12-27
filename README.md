@@ -1,5 +1,7 @@
 # brother-long-print-scan
 
+Brother driver won't print or scan longer than 17 inches (431.8 mm)?
+
 Long prints and long scans on a Brother MFC-J6520DW: prints strips up to about 1 m and scans strips up to about 0.8 m in one pass.
 The Windows driver stops at 431.8 mm for both.
 
